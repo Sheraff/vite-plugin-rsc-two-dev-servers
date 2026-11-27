@@ -37,3 +37,5 @@ server A, after B closed:  Error: Vite module runner has been closed.
 ```
 
 Found while testing TanStack Start's RSC support (two dev servers in one test worker).
+
+Reported upstream: https://github.com/vitejs/vite-plugin-react/issues/1589
